@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sedap — Studi Kasus UI/UX</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#">
+      <svg viewBox="0 0 96 96" fill="none" width="32" height="32" aria-hidden="true">
+        <rect width="96" height="96" rx="28" fill="#A64B2A"/>
+        <path d="M36 38C31 33 41 30 36 24" stroke="#E8B66A" stroke-width="4" stroke-linecap="round"/>
+        <path d="M48 35C43 29 53 26 48 19" stroke="#F0C77D" stroke-width="4" stroke-linecap="round"/>
+        <path d="M60 38C55 33 65 30 60 24" stroke="#E8B66A" stroke-width="4" stroke-linecap="round"/>
+        <path d="M20 48H76C76 65 64 76 48 76C32 76 20 65 20 48Z" fill="#FAF7F3"/>
+        <rect x="16" y="45" width="64" height="6" rx="3" fill="#FCE6D3"/>
+        <path d="M28 61C40 66 56 66 68 61" stroke="#E8B66A" stroke-width="3" stroke-linecap="round"/>
+        <rect x="36" y="77" width="24" height="5" rx="2.5" fill="#FAF7F3"/>
+      </svg>
+      <span>Sedap</span>
+    </a>
+    <ul>
+      <li><a href="#empathize">Empathize</a></li>
+      <li><a href="#define">Define</a></li>
+      <li><a href="#ideate">Ideate</a></li>
+      <li><a href="#prototype">Prototype</a></li>
+      <li><a href="#test">Test</a></li>
+    </ul>
+    <!-- [3/3] LINK FIGMA PROTOTYPE -->
+    <a class="btn sm" href="https://www.figma.com/proto/9nvcJ23sFFRqFK1wbspVCX/UI-UX?node-id=22-25&t=q5mtkJRlMC2lCui9-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=22%3A25" target="_blank" rel="noopener">Coba Prototype</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Studi Kasus UI/UX · Mobile App</div>
+      <h1>Pesan makanan <em>dari meja</em>, tanpa antre.</h1>
+      <p class="lead">Sedap adalah aplikasi pemesanan dine-in lewat scan QR meja, dirancang dari riset tentang kenapa orang lebih memilih membeli langsung ketimbang lewat aplikasi pesan-antar.</p>
+      <div class="meta">
+        <span class="chip">Rizky Fadliansyah · 254311013</span>
+        <span class="chip">UI/UX · Politeknik Negeri Madiun</span>
+        <span class="chip gold">Figma · FigJam · Design Thinking</span>
+      </div>
+      <div class="actions">
+        <!-- [3/3] LINK FIGMA PROTOTYPE -->
+        <a class="btn" href="https://www.figma.com/proto/9nvcJ23sFFRqFK1wbspVCX/UI-UX?node-id=22-25&t=q5mtkJRlMC2lCui9-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=22%3A25" target="_blank" rel="noopener">Coba prototype →</a>
+        <!-- [1/3] LINK FIGJAM USER PERSONA -->
+        <a class="btn ghost" href="https://www.figma.com/board/ReEVMA7MgnRFQDprIXaJEV/YUDI-KOS?node-id=0-1&t=72qyHlnHqf6mVUZI-1" target="_blank" rel="noopener">FigJam persona</a>
+        <!-- [2/3] LINK FIGMA HIGH-FIDELITY -->
+        <a class="btn ghost" href="https://www.figma.com/design/9nvcJ23sFFRqFK1wbspVCX/UI-UX?node-id=0-1&t=8XegPU4UOIXA1fTN-1" target="_blank" rel="noopener">Figma high-fidelity</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <svg viewBox="0 0 96 96" fill="none" width="110" height="110" aria-hidden="true">
+        <rect width="96" height="96" rx="28" fill="#A64B2A"/>
+        <path d="M36 38C31 33 41 30 36 24" stroke="#E8B66A" stroke-width="4" stroke-linecap="round"/>
+        <path d="M48 35C43 29 53 26 48 19" stroke="#F0C77D" stroke-width="4" stroke-linecap="round"/>
+        <path d="M60 38C55 33 65 30 60 24" stroke="#E8B66A" stroke-width="4" stroke-linecap="round"/>
+        <path d="M20 48H76C76 65 64 76 48 76C32 76 20 65 20 48Z" fill="#FAF7F3"/>
+        <rect x="16" y="45" width="64" height="6" rx="3" fill="#FCE6D3"/>
+        <path d="M28 61C40 66 56 66 68 61" stroke="#E8B66A" stroke-width="3" stroke-linecap="round"/>
+        <rect x="36" y="77" width="24" height="5" rx="2.5" fill="#FAF7F3"/>
+      </svg>
+      <div class="hc-name">Sedap</div>
+      <div class="hc-tag">WARUNG MAKAN</div>
+      <div class="hc-chips">
+        <span class="chip">Scan QR</span>
+        <span class="chip gold">Pesan</span>
+        <span class="chip">Bayar</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <div class="why">
+      <div>
+        <div class="eyebrow eyebrow-gold">Kenapa Sedap?</div>
+        <h2>Orang suka praktis, tapi tidak suka kejutan biaya.</h2>
+        <p>Dari empat wawancara, aplikasi pesan-antar dipakai ketika ada hambatan seperti sibuk, malas, atau lokasi jauh. Kalau tempatnya dekat, membeli langsung jadi pilihan karena bebas ongkir dan makanannya terlihat jelas. Sedap menggabungkan kepraktisan aplikasi dengan keuntungan membeli langsung.</p>
+      </div>
+      <div>
+        <div class="goal"><b>Transparan</b><span>Total biaya dan promo jelas sebelum membayar.</span></div>
+        <div class="goal"><b>Inklusif</b><span>Ukuran teks dapat diatur dan antarmuka sederhana.</span></div>
+        <div class="goal"><b>Praktis</b><span>Scan QR meja dan checkout hanya tiga langkah.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="empathize" class="sec-empathize">
+  <div class="wrap">
+    <div class="stage"><div class="no">1</div><div class="eyebrow no-mb">Tahap 1</div></div>
+    <h2>Empathize</h2>
+    <p class="lead">Memahami kebiasaan dan kebutuhan pengguna lewat wawancara dan observasi, lalu merangkumnya dalam user journey map dan persona.</p>
+
+    <div class="grid g2 mt-24">
+      <div class="card">
+        <h3>Metodologi riset</h3>
+        <ul class="list mt-10">
+          <li><b>Wawancara</b> semi-terstruktur dengan 4 narasumber: mahasiswa, driver online, penjual, dan ibu rumah tangga.</li>
+          <li><b>Observasi</b> dari catatan wawancara yang dikelompokkan per narasumber.</li>
+          <li><b>User journey map</b> per narasumber dengan 5 tahap: Awareness, Consideration, Booking, Ride, After Use.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Pertanyaan wawancara</h3>
+        <ul class="list mt-10">
+          <li>Kebiasaan membeli makanan dan menu favorit seminggu terakhir.</li>
+          <li>Alasan memilih aplikasi atau membeli langsung.</li>
+          <li>Perbandingan promo, ongkir, dan menu di GoFood dan GrabFood.</li>
+          <li>Pengalaman soal kualitas dan kemasan makanan.</li>
+          <li>Kendala UI/UX dan fitur yang diinginkan.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="sub">User persona</div>
+    <div class="grid g2">
+      <div class="card persona">
+        <div class="avatar">N</div>
+        <div>
+          <h4>Nino</h4>
+          <div class="role">Mahasiswa, 20 · Pesan lewat aplikasi 2–4× seminggu</div>
+          <blockquote>“Praktis banget, gak perlu keluar kosan, tinggal pilih-pilih resto.”</blockquote>
+          <div class="chips"><span class="chip">Hemat &amp; praktis</span><span class="chip">Bandingkan promo</span></div>
+        </div>
+      </div>
+      <div class="card persona">
+        <div class="avatar av-gold">F</div>
+        <div>
+          <h4>Firman</h4>
+          <div class="role">Driver online, 30 · Lebih sering beli langsung</div>
+          <blockquote>“Beli langsung tuh lebih praktis kalau tempatnya dekat, gak perlu nunggu abang ojol dan gak kena ongkir.”</blockquote>
+          <div class="chips"><span class="chip">Bebas ongkir</span><span class="chip">Lihat langsung</span></div>
+        </div>
+      </div>
+      <div class="card persona">
+        <div class="avatar av-orange">N</div>
+        <div>
+          <h4>Nabil</h4>
+          <div class="role">Penjual kebab, 20 · Pakai aplikasi ±6 bulan sekali</div>
+          <blockquote>“Selain terjamin kehalalannya, kriteria yang paling penting buat saya itu kebersihannya.”</blockquote>
+          <div class="chips"><span class="chip">Halal &amp; bersih</span><span class="chip">Foto asli</span></div>
+        </div>
+      </div>
+      <div class="card persona">
+        <div class="avatar av-peach">H</div>
+        <div>
+          <h4>Heni</h4>
+          <div class="role">Ibu rumah tangga, 50 · Pesan lewat aplikasi saat tidak ada lauk</div>
+          <blockquote>“Tulisannya beberapa menu kekecilan.”</blockquote>
+          <div class="chips"><span class="chip">Teks besar</span><span class="chip">Antarmuka sederhana</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="sub">FigJam · User Persona</div>
+    <div class="embed-box">
+      <!-- [1/3] GANTI src DENGAN EMBED FIGJAM USER PERSONA -->
+      <iframe src="https://embed.figma.com/board/ReEVMA7MgnRFQDprIXaJEV/YUDI-KOS?node-id=0-1&embed-host=share" allowfullscreen title="FigJam User Persona"></iframe>
+    </div>
+  </div>
+</section>
+
+<section id="define" class="sec-white">
+  <div class="wrap">
+    <div class="stage"><div class="no">2</div><div class="eyebrow no-mb">Tahap 2</div></div>
+    <h2>Define</h2>
+    <p class="lead">Hasil wawancara dikelompokkan dengan affinity diagram, disaring menjadi insight, lalu dirumuskan menjadi problem statement.</p>
+
+    <div class="sub">Affinity diagram · 5 kategori</div>
+    <div class="grid g5">
+      <div class="cat"><b>1 · Accessibility &amp; UI</b>Filter pencarian, restoran terdekat, foto menu.</div>
+      <div class="cat"><b>2 · Payment &amp; Promo</b>Promo, voucher, ongkir, total harga.</div>
+      <div class="cat"><b>3 · Service Efficiency</b>Estimasi waktu, kondisi makanan, ongkir.</div>
+      <div class="cat"><b>4 · UX &amp; Familiarity</b>Kebiasaan, beli langsung vs aplikasi.</div>
+      <div class="cat"><b>5 · Safety &amp; Trust</b>Halal, kebersihan, pelayanan, foto menu.</div>
+    </div>
+
+    <div class="sub">Insight utama</div>
+    <div class="grid g4">
+      <div class="card insight"><div class="n">01</div>Aplikasi dipakai saat ada hambatan. Kalau tempatnya dekat, membeli langsung jadi pilihan utama.</div>
+      <div class="card insight"><div class="n">02</div>Loyalitas pada satu aplikasi rendah. Pilihan ditentukan kebiasaan dan total biaya.</div>
+      <div class="card insight"><div class="n">03</div>Promo menarik perhatian, tetapi syarat yang rumit mengurangi manfaatnya.</div>
+      <div class="card insight"><div class="n">04</div>Biaya tambahan terasa tersembunyi sampai tahap akhir. Transparansi total biaya jadi kebutuhan utama.</div>
+      <div class="card insight"><div class="n">05</div>Banyak pilihan tanpa penyaring yang relevan membuat memilih melelahkan.</div>
+      <div class="card insight"><div class="n">06</div>Kondisi makanan saat tiba bergantung pada jarak dan ketepatan pengiriman, sehingga cara offline lebih dipercaya.</div>
+      <div class="card insight"><div class="n">07</div>Visual yang tidak sesuai kenyataan menurunkan kepercayaan.<br><span class="tag">Perlu diuji</span></div>
+      <div class="card insight"><div class="n">08</div>Kepercayaan pada tempat makan (halal, bersih, pelayanan) lebih menentukan daripada promo.<br><span class="tag">Hipotesis</span></div>
+    </div>
+
+    <div class="sub">Problem statement</div>
+    <div class="ps">
+      Pengguna ingin memesan makanan dengan praktis, tetapi merasa tidak yakin pada total biaya, kualitas visual menu, dan kemudahan memilih, sehingga banyak yang kembali membeli langsung.
+    </div>
+  </div>
+</section>
+
+<section id="ideate">
+  <div class="wrap">
+    <div class="stage"><div class="no">3</div><div class="eyebrow no-mb">Tahap 3</div></div>
+    <h2>Ideate</h2>
+    <p class="lead">Prioritas ide, alur pengguna (user flow), dan tampilan desain high-fidelity di Figma.</p>
+
+    <div class="sub">Prioritas ide</div>
+    <div class="quad">
+      <div class="cell win">
+        <h4>Dampak tinggi · usaha rendah</h4>
+        <ul>
+          <li>Rincian total biaya sejak halaman menu</li>
+          <li>Ringkas syarat voucher jadi satu kalimat</li>
+          <li>Estimasi waktu tiba di setiap kartu</li>
+          <li>Label atau filter “Terdekat”</li>
+          <li>Kelompokkan promo dalam satu bagian</li>
+        </ul>
+      </div>
+      <div class="cell">
+        <h4>Dampak tinggi · usaha tinggi</h4>
+        <ul>
+          <li>Filter pencarian cerdas</li>
+          <li>Mode tampilan sederhana</li>
+          <li>Pembanding total harga antar resto</li>
+          <li>Foto menu dari ulasan pembeli</li>
+        </ul>
+      </div>
+      <div class="cell">
+        <h4>Dampak rendah · usaha rendah</h4>
+        <ul><li>Tooltip singkat untuk tiap fitur</li></ul>
+      </div>
+      <div class="cell">
+        <h4>Dampak rendah · usaha tinggi</h4>
+        <ul>
+          <li>Maskot AI interaktif</li>
+          <li>Rekomendasi menu otomatis berbasis AI</li>
+          <li>Redesain total antarmuka</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="sub">User flow</div>
+    <div class="flow">
+      <div class="step"><i>1</i><span>Scan QR meja</span></div>
+      <div class="step"><i>2</i><span>Pilih menu</span></div>
+      <div class="step"><i>3</i><span>Tray &amp; keranjang</span></div>
+      <div class="step"><i>4</i><span>Checkout review</span></div>
+      <div class="step"><i>5</i><span>Bayar</span></div>
+      <div class="step"><i>6</i><span>Status &amp; riwayat</span></div>
+    </div>
+
+    <div class="sub">Figma · High-Fidelity UI/UX</div>
+    <div class="embed-box">
+      <!-- [2/3] GANTI src DENGAN EMBED FIGMA HIGH-FIDELITY -->
+      <iframe src="https://embed.figma.com/design/9nvcJ23sFFRqFK1wbspVCX/UI-UX?node-id=0-1&embed-host=share" allowfullscreen title="Figma High-Fidelity Sedap"></iframe>
+    </div>
+  </div>
+</section>
+
+<section id="prototype" class="sec-proto">
+  <div class="wrap">
+    <div class="stage"><div class="no">4</div><div class="eyebrow no-mb">Tahap 4</div></div>
+    <h2>Prototype</h2>
+    <p class="lead">Prototype interaktif di Figma untuk alur pemesanan dine-in lewat QR meja.</p>
+
+    <div class="proto-wrap mt-24">
+      <div>
+        <h3>Coba langsung di sini</h3>
+        <p class="lead proto-desc">Prototype di samping bisa diklik. Coba alur utamanya:</p>
+        <ol class="try">
+          <li>Mulai dari <b>Scan QR</b>, lalu tekan <b>Masuk Ke Menu</b>.</li>
+          <li>Tekan <b>+ Tambah</b> pada menu, lalu <b>Lanjut ke Keranjang</b>.</li>
+          <li>Cek rincian biaya di <b>Keranjang</b> dan lanjut ke <b>Checkout</b>.</li>
+          <li>Konfirmasi pesanan dan lihat <b>status pembayaran</b>.</li>
+        </ol>
+        <!-- [3/3] LINK FIGMA PROTOTYPE -->
+        <a class="btn" href="https://www.figma.com/proto/9nvcJ23sFFRqFK1wbspVCX/UI-UX?node-id=22-25&t=q5mtkJRlMC2lCui9-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=22%3A25" target="_blank" rel="noopener">Buka layar penuh di Figma →</a>
+      </div>
+      <div class="proto-phone">
+        <!-- [3/3] GANTI src DENGAN EMBED FIGMA PROTOTYPE -->
+        <iframe src="https://embed.figma.com/proto/9nvcJ23sFFRqFK1wbspVCX/UI-UX?node-id=22-25&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=22%3A25&embed-host=share" allowfullscreen title="Prototype Sedap di Figma"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="test">
+  <div class="wrap">
+    <div class="stage"><div class="no">5</div><div class="eyebrow no-mb">Tahap 5</div></div>
+    <h2>Test</h2>
+    <p class="lead">Evaluasi heuristik awal dan rencana uji coba ke pengguna.</p>
+
+    <div class="sub">Evaluasi desain (heuristik)</div>
+    <table>
+      <tr><th>Prinsip</th><th>Temuan</th></tr>
+      <tr><td>Visibilitas status sistem</td><td><span class="ok">Baik.</span> Stepper checkout, badge status pembayaran, dan indikator menu tersimpan.</td></tr>
+      <tr><td>Kesesuaian dengan dunia nyata</td><td><span class="ok">Baik.</span> Bahasa Indonesia dan istilah warung (meja, kasir, tunai).</td></tr>
+      <tr><td>Fleksibilitas dan efisiensi</td><td><span class="ok">Baik.</span> Ukuran teks, bahasa, dan pilihan pembayaran dapat diatur.</td></tr>
+      <tr><td>Kontrol dan kebebasan pengguna</td><td><span class="warn">Perlu perbaikan.</span> Tombol “Hapus” di menu tersimpan belum punya konfirmasi atau undo.</td></tr>
+      <tr><td>Konsistensi</td><td><span class="warn">Perlu perbaikan.</span> Data contoh antar layar belum sepenuhnya seragam.</td></tr>
+      <tr><td>Bantuan dan petunjuk</td><td><span class="warn">Belum ada.</span> Tooltip atau panduan singkat masih prioritas rendah.</td></tr>
+    </table>
+
+    <div class="sub">Rencana uji coba pengguna</div>
+    <div class="grid g2">
+      <div class="card">
+        <h3 class="mb-8">Tugas uji</h3>
+        <ol class="try no-m">
+          <li>Scan QR meja lalu pesan dua menu.</li>
+          <li>Cek total biaya dan lanjut checkout.</li>
+          <li>Pilih metode pembayaran dan selesaikan pesanan.</li>
+          <li>Ubah ukuran teks di Pengaturan.</li>
+        </ol>
+      </div>
+      <div class="card">
+        <h3 class="mb-8">Yang dicatat</h3>
+        <ul class="list no-m">
+          <li>Berhasil atau tidak, per tugas.</li>
+          <li>Waktu penyelesaian.</li>
+          <li>Komentar dan kesulitan yang muncul.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="creator">
+      <div class="eyebrow">Creator Profile</div>
+      <h3>Rizky Fadliansyah</h3>
+      <div class="note">Teknologi Rekayasa Perangkat Lunak · 254311013</div>
+    </div>
+  </div>
+</section>
+
+<footer>© 2026 Rizky Fadliansyah · Dibuat dengan Figma &amp; FigJam</footer>
+
+</body>
+</html>

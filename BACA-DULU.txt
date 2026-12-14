@@ -1,0 +1,12 @@
+CARA PAKAI
+1. Export gambar dari Figma/FigJam (PNG, 2x) lalu simpan di folder img/ dengan nama persis:
+   FigJam : persona-journey.png, affinity.png, prioritas.png
+   Figma  : uikit.png, scan-qr.png, beranda.png, tray.png, keranjang.png, checkout.png, pengaturan.png
+   Foto   : foto.jpg
+   (gambar yang belum ada akan tampil sebagai kotak peach berisi petunjuk)
+2. Buka index.html dan ganti semua teks dalam kurung siku [ ... ]:
+   nama, NIM, kampus, mata kuliah, peranmu, durasi, nama tim, kalimat problem statement final, refleksi, tahun.
+3. Link Figma (prototype) dan FigJam (riset) sudah terpasang. Pastikan kedua file diatur
+   Share -> "Anyone with the link" -> "Can view".
+4. Bagian Test: isi hasil uji hanya kalau kamu benar-benar menguji. Kalau tidak, hapus kotak kuning "Isi sendiri".
+5. Deploy ke Vercel (upload folder ke GitHub lalu Import Project di vercel.com).
