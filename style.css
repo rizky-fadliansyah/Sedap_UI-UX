@@ -59,6 +59,8 @@ h3 { font-size: 21px; }
 .mt-10 { margin-top: 10px; }
 .mt-24 { margin-top: 24px; }
 .mb-8 { margin-bottom: 8px; }
+.mb-14 { margin-bottom: 14px; }
+.mb-16 { margin-bottom: 16px; }
 .no-m { margin: 0; }
 
 /* Navbar */
@@ -207,6 +209,9 @@ th, td { text-align: left; padding: 12px 16px; border-bottom: 1px solid var(--p2
 th { background: var(--s200); font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--p700); }
 .ok { color: #1F6B3D; font-weight: 700; }
 .warn { color: #B9812F; font-weight: 700; }
+
+.summary-copy { font-size: 14.5px; color: var(--n700); }
+.summary-copy b { color: var(--n900); }
 
 .creator { background: #fff; border: 1px solid var(--p200); border-radius: 20px; padding: 28px; text-align: center; max-width: 420px; margin: 28px auto 0; }
 .creator-chips { justify-content: center; margin-top: 12px; }
